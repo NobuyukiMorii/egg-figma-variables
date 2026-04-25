@@ -1,0 +1,200 @@
+{
+  "color": {
+    "surface": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [1, 1, 1],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      }
+    },
+    "onSurface": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.0667, 0.0941, 0.1529],
+        "alpha": 1,
+        "hex": "#111827"
+      }
+    },
+    "onSurfaceVariant": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.4196, 0.4471, 0.502],
+        "alpha": 1,
+        "hex": "#6B7280"
+      }
+    },
+    "onSurfaceMuted": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.6078, 0.6471, 0.7059],
+        "alpha": 1,
+        "hex": "#9BA5B4"
+      }
+    },
+    "outline": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.898, 0.9059, 0.9216],
+        "alpha": 1,
+        "hex": "#E5E7EB"
+      }
+    },
+    "primary": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9373, 0.2667, 0.2667],
+        "alpha": 1,
+        "hex": "#EF4444"
+      }
+    },
+    "onPrimary": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [1, 1, 1],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.primary}"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9569, 0.7725, 0.2588],
+        "alpha": 1,
+        "hex": "#F4C542"
+      }
+    }
+  },
+  "spacing": {
+    "4": {
+      "$type": "number",
+      "$value": 4
+    },
+    "8": {
+      "$type": "number",
+      "$value": 8
+    },
+    "12": {
+      "$type": "number",
+      "$value": 12
+    },
+    "16": {
+      "$type": "number",
+      "$value": 16
+    },
+    "24": {
+      "$type": "number",
+      "$value": 24
+    },
+    "32": {
+      "$type": "number",
+      "$value": 32
+    }
+  },
+  "radius": {
+    "0": {
+      "$type": "number",
+      "$value": 0
+    },
+    "4": {
+      "$type": "number",
+      "$value": 4
+    },
+    "8": {
+      "$type": "number",
+      "$value": 8
+    },
+    "12": {
+      "$type": "number",
+      "$value": 12
+    },
+    "16": {
+      "$type": "number",
+      "$value": 16
+    },
+    "999": {
+      "$type": "number",
+      "$value": 999
+    }
+  },
+  "typography": {
+    "fontWeight": {
+      "400": {
+        "$type": "number",
+        "$value": 400
+      },
+      "500": {
+        "$type": "number",
+        "$value": 500
+      },
+      "700": {
+        "$type": "number",
+        "$value": 700
+      }
+    },
+    "fontSize": {
+      "12": {
+        "$type": "number",
+        "$value": 12
+      },
+      "14": {
+        "$type": "number",
+        "$value": 14
+      },
+      "16": {
+        "$type": "number",
+        "$value": 16
+      },
+      "20": {
+        "$type": "number",
+        "$value": 20
+      },
+      "32": {
+        "$type": "number",
+        "$value": 32
+      },
+      "64": {
+        "$type": "number",
+        "$value": 64
+      }
+    },
+    "lineHeight": {
+      "18": {
+        "$type": "number",
+        "$value": 18
+      },
+      "20": {
+        "$type": "number",
+        "$value": 20
+      },
+      "24": {
+        "$type": "number",
+        "$value": 24
+      },
+      "28": {
+        "$type": "number",
+        "$value": 28
+      },
+      "40": {
+        "$type": "number",
+        "$value": 40
+      },
+      "72": {
+        "$type": "number",
+        "$value": 72
+      }
+    }
+  }
+}
